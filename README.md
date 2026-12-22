@@ -3,7 +3,7 @@
 
 ## 💫 About Me:
 
-I'm a 20-year-old developer currently messing around with autonomous agents in the startup space.
+I'm a 21-year-old developer currently messing around with autonomous agents in the startup space.
 
 ## 📬 Reach Me Out:
 
